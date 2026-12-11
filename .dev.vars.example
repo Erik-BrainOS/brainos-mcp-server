@@ -1,0 +1,8 @@
+# Copy to .dev.vars (gitignored). Used by `wrangler dev` and by scripts/seed.mjs + scripts/probe-isolation.mjs.
+# Local Supabase: `supabase start` prints both values (API URL + service_role key).
+SUPABASE_URL=http://127.0.0.1:54321
+SUPABASE_SERVICE_KEY=replace-with-service-role-key
+# Embeddings (google/gemini-embedding-001 at 1536 dims) via OpenRouter.
+OPENROUTER_API_KEY=replace-with-openrouter-key
+# Where the scripts reach the worker. `wrangler dev` default:
+WORKER_URL=http://localhost:8787

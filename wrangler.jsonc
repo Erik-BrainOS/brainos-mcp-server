@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "brainos-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "durable_objects": {
+    "bindings": [{ "name": "MCP_OBJECT", "class_name": "BrainOSv2" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["BrainOSv2"] }]
+  // Secrets (SUPABASE_URL, SUPABASE_SERVICE_KEY, OPENROUTER_API_KEY) live in
+  // .dev.vars locally (see .dev.vars.example) and `wrangler secret put` in production.
+  // There is no shared bearer token: auth is per-user rows in connector_tokens.
+}
