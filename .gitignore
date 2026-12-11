@@ -1,0 +1,8 @@
+node_modules/
+.dev.vars
+.env
+TOKENS.md
+.wrangler/
+.DS_Store
+supabase/.temp/
+supabase/.branches/

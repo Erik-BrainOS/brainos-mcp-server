@@ -1,0 +1,2 @@
+# Minimal config for `supabase start` / `supabase db reset` (applies supabase/migrations in order).
+project_id = "brainos-mcp"
